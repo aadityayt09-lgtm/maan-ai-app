@@ -1,0 +1,1230 @@
+[
+  {
+    "time": "2026-04-08T14:26:57.137215",
+    "user": "test@gmail.com",
+    "event": "login",
+    "detail": {
+      "username": "test@gmail.com"
+    }
+  },
+  {
+    "time": "2026-04-08T14:27:15.224704",
+    "user": "test@gmail.com",
+    "event": "new_chat",
+    "detail": {
+      "title": "New Chat"
+    }
+  },
+  {
+    "time": "2026-04-08T14:27:15.987268",
+    "user": "test@gmail.com",
+    "event": "new_chat",
+    "detail": {
+      "title": "New Chat"
+    }
+  },
+  {
+    "time": "2026-04-08T14:27:16.228487",
+    "user": "test@gmail.com",
+    "event": "new_chat",
+    "detail": {
+      "title": "New Chat"
+    }
+  },
+  {
+    "time": "2026-04-08T14:27:16.446675",
+    "user": "test@gmail.com",
+    "event": "new_chat",
+    "detail": {
+      "title": "New Chat"
+    }
+  },
+  {
+    "time": "2026-04-08T14:27:16.673430",
+    "user": "test@gmail.com",
+    "event": "new_chat",
+    "detail": {
+      "title": "New Chat"
+    }
+  },
+  {
+    "time": "2026-04-08T14:27:21.471950",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "hy"
+    }
+  },
+  {
+    "time": "2026-04-08T14:27:21.476954",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Samajh gaya. Main isme tumhari help kar sakta hoon — bas jo specifically chahiye wo bolo."
+    }
+  },
+  {
+    "time": "2026-04-08T14:27:33.385462",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "tera naam kya haioi"
+    }
+  },
+  {
+    "time": "2026-04-08T14:27:34.429275",
+    "user": "test@gmail.com",
+    "event": "research_used",
+    "detail": {
+      "query": "tera naam kya haioi",
+      "results_count": 0
+    }
+  },
+  {
+    "time": "2026-04-08T14:27:34.435258",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Samajh gaya. Main isme tumhari help kar sakta hoon — bas jo specifically chahiye wo bolo."
+    }
+  },
+  {
+    "time": "2026-04-08T14:27:44.981081",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "tera naam kyaa hai "
+    }
+  },
+  {
+    "time": "2026-04-08T14:27:44.990075",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Samajh gaya. Main isme tumhari help kar sakta hoon — bas jo specifically chahiye wo bolo."
+    }
+  },
+  {
+    "time": "2026-04-08T14:37:31.664271",
+    "user": "test@gmail.com",
+    "event": "login",
+    "detail": {
+      "username": "test@gmail.com"
+    }
+  },
+  {
+    "time": "2026-04-08T14:37:51.572609",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "hy"
+    }
+  },
+  {
+    "time": "2026-04-08T14:37:54.093910",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Samajh gaya. Main isme tumhari help kar sakta hoon — bas jo specifically chahiye wo bolo."
+    }
+  },
+  {
+    "time": "2026-04-08T14:38:12.511794",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "prime minister kon india ka"
+    }
+  },
+  {
+    "time": "2026-04-08T14:38:13.161321",
+    "user": "test@gmail.com",
+    "event": "research_used",
+    "detail": {
+      "query": "prime minister kon india ka",
+      "results_count": 0
+    }
+  },
+  {
+    "time": "2026-04-08T14:38:13.326223",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Samajh gaya. Main isme tumhari help kar sakta hoon — bas jo specifically chahiye wo bolo."
+    }
+  },
+  {
+    "time": "2026-04-08T14:44:32.183140",
+    "user": "test@gmail.com",
+    "event": "login",
+    "detail": {
+      "username": "test@gmail.com"
+    }
+  },
+  {
+    "time": "2026-04-08T14:44:42.081603",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "hy"
+    }
+  },
+  {
+    "time": "2026-04-08T14:44:42.806561",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Samajh gaya. Main isme tumhari help kar sakta hoon — bas jo specifically chahiye wo bolo."
+    }
+  },
+  {
+    "time": "2026-04-08T14:45:08.885962",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "hy"
+    }
+  },
+  {
+    "time": "2026-04-08T14:45:09.068797",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Samajh gaya. Main isme tumhari help kar sakta hoon — bas jo specifically chahiye wo bolo."
+    }
+  },
+  {
+    "time": "2026-04-08T14:46:13.153947",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "who is prime minister og india"
+    }
+  },
+  {
+    "time": "2026-04-08T14:46:13.755399",
+    "user": "test@gmail.com",
+    "event": "research_used",
+    "detail": {
+      "query": "who is prime minister og india",
+      "results_count": 0
+    }
+  },
+  {
+    "time": "2026-04-08T14:46:13.937005",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Samajh gaya. Main isme tumhari help kar sakta hoon — bas jo specifically chahiye wo bolo."
+    }
+  },
+  {
+    "time": "2026-04-09T11:17:37.722652",
+    "user": "test@gmail.com",
+    "event": "login",
+    "detail": {
+      "username": "test@gmail.com"
+    }
+  },
+  {
+    "time": "2026-04-09T11:17:42.625147",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "HY"
+    }
+  },
+  {
+    "time": "2026-04-09T11:17:42.628668",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Samajh gaya. Main isme tumhari help kar sakta hoon — bas jo specifically chahiye wo bolo."
+    }
+  },
+  {
+    "time": "2026-04-09T11:17:51.320553",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "TU KON HAI"
+    }
+  },
+  {
+    "time": "2026-04-09T11:17:52.243917",
+    "user": "test@gmail.com",
+    "event": "research_used",
+    "detail": {
+      "query": "TU KON HAI",
+      "results_count": 0
+    }
+  },
+  {
+    "time": "2026-04-09T11:17:52.249051",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Main MAAN AI hoon, tumhari help ke liye bana hoon."
+    }
+  },
+  {
+    "time": "2026-04-09T11:18:11.036696",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "TU MKO YE BTA TEKO KITNI LANGUAGES AATI HAI "
+    }
+  },
+  {
+    "time": "2026-04-09T11:18:11.390615",
+    "user": "test@gmail.com",
+    "event": "research_used",
+    "detail": {
+      "query": "TU MKO YE BTA TEKO KITNI LANGUAGES AATI HAI ",
+      "results_count": 0
+    }
+  },
+  {
+    "time": "2026-04-09T11:18:11.396660",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Samajh gaya. Main isme tumhari help kar sakta hoon — bas jo specifically chahiye wo bolo."
+    }
+  },
+  {
+    "time": "2026-04-09T11:18:21.274815",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "TKO KISNE BANAYA HAI"
+    }
+  },
+  {
+    "time": "2026-04-09T11:18:21.278666",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Samajh gaya. Main isme tumhari help kar sakta hoon — bas jo specifically chahiye wo bolo."
+    }
+  },
+  {
+    "time": "2026-04-09T11:18:35.474922",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "TERE BARE ME BTA"
+    }
+  },
+  {
+    "time": "2026-04-09T11:18:35.478445",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Samajh gaya. Main isme tumhari help kar sakta hoon — bas jo specifically chahiye wo bolo."
+    }
+  },
+  {
+    "time": "2026-04-09T11:18:58.578611",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "HY]"
+    }
+  },
+  {
+    "time": "2026-04-09T11:18:58.581611",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Dekho, baat samajh gaya. Seedha point bolo, main proper jawab dunga."
+    }
+  },
+  {
+    "time": "2026-04-09T11:19:11.022686",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "TU KON HAI FILAHAL MERA "
+    }
+  },
+  {
+    "time": "2026-04-09T11:19:11.754966",
+    "user": "test@gmail.com",
+    "event": "research_used",
+    "detail": {
+      "query": "TU KON HAI FILAHAL MERA ",
+      "results_count": 0
+    }
+  },
+  {
+    "time": "2026-04-09T11:19:11.758473",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Main MAAN AI hoon, tumhari help ke liye bana hoon."
+    }
+  },
+  {
+    "time": "2026-04-09T11:19:23.107853",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "TO TKO TO FATHER LIKHA HUA HAO"
+    }
+  },
+  {
+    "time": "2026-04-09T11:19:23.112386",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Dekho, baat samajh gaya. Seedha point bolo, main proper jawab dunga."
+    }
+  },
+  {
+    "time": "2026-04-09T12:02:22.307512",
+    "user": "test@gmail.com",
+    "event": "login",
+    "detail": {
+      "username": "test@gmail.com"
+    }
+  },
+  {
+    "time": "2026-04-09T12:03:21.376952",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "HY"
+    }
+  },
+  {
+    "time": "2026-04-09T12:03:21.380946",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Samajh gaya. Jo poochna hai seedha bolo, main proper jawab dunga."
+    }
+  },
+  {
+    "time": "2026-04-09T12:03:36.112765",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "OR SUNA"
+    }
+  },
+  {
+    "time": "2026-04-09T12:03:36.117767",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Samajh gaya. Jo poochna hai seedha bolo, main proper jawab dunga."
+    }
+  },
+  {
+    "time": "2026-04-09T12:03:55.053743",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "TERA NAAM KYA HAI "
+    }
+  },
+  {
+    "time": "2026-04-09T12:03:55.432937",
+    "user": "test@gmail.com",
+    "event": "research_used",
+    "detail": {
+      "query": "TERA NAAM KYA HAI ",
+      "results_count": 4
+    }
+  },
+  {
+    "time": "2026-04-09T12:03:55.437263",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Maine is topic par useful info dekhi hai:\\n\\n1. TERA 哈啦板 - 巴哈姆特\\n歡迎來到TERA哈啦板，最新資訊及情報分享、精華好文查找、創作交流討論，盡在巴哈姆特！\\n\\n2. 【心得】好"
+    }
+  },
+  {
+    "time": "2026-04-09T12:16:43.546935",
+    "user": "test@gmail.com",
+    "event": "login",
+    "detail": {
+      "username": "test@gmail.com"
+    }
+  },
+  {
+    "time": "2026-04-09T12:16:48.177119",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "HELO "
+    }
+  },
+  {
+    "time": "2026-04-09T12:16:50.253373",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Jo poochna hai seedha bolo, main proper jawab dunga."
+    }
+  },
+  {
+    "time": "2026-04-09T12:16:53.019831",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "ME AAITYA"
+    }
+  },
+  {
+    "time": "2026-04-09T12:16:53.124042",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Jo poochna hai seedha bolo, main proper jawab dunga."
+    }
+  },
+  {
+    "time": "2026-04-09T12:18:39.781702",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "INDAI ME KITNE LOG HAI"
+    }
+  },
+  {
+    "time": "2026-04-09T12:18:40.180716",
+    "user": "test@gmail.com",
+    "event": "research_used",
+    "detail": {
+      "query": "INDAI ME KITNE LOG HAI",
+      "results_count": 0
+    }
+  },
+  {
+    "time": "2026-04-09T12:18:40.292517",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Jo poochna hai seedha bolo, main proper jawab dunga."
+    }
+  },
+  {
+    "time": "2026-04-09T12:26:35.420350",
+    "user": "aadityamahajan815@gmail.com",
+    "event": "signup",
+    "detail": {
+      "username": "aadityamahajan815@gmail.com"
+    }
+  },
+  {
+    "time": "2026-04-09T12:26:40.135601",
+    "user": "aadityamahajan815@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "HEELOP"
+    }
+  },
+  {
+    "time": "2026-04-09T12:26:40.634092",
+    "user": "aadityamahajan815@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Jo poochna hai seedha bolo, main proper jawab dunga."
+    }
+  },
+  {
+    "time": "2026-04-09T12:26:52.379903",
+    "user": "aadityamahajan815@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "ME BHOT SAD HU"
+    }
+  },
+  {
+    "time": "2026-04-09T12:26:52.763269",
+    "user": "aadityamahajan815@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Jo poochna hai seedha bolo, main proper jawab dunga."
+    }
+  },
+  {
+    "time": "2026-04-09T12:41:18.173221",
+    "user": "aadityamahajan815@gmail.com",
+    "event": "login",
+    "detail": {
+      "username": "aadityamahajan815@gmail.com"
+    }
+  },
+  {
+    "time": "2026-04-09T12:41:22.518299",
+    "user": "aadityamahajan815@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "HY"
+    }
+  },
+  {
+    "time": "2026-04-09T12:41:24.292923",
+    "user": "aadityamahajan815@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Hey there! How's it going?"
+    }
+  },
+  {
+    "time": "2026-04-09T12:41:41.425759",
+    "user": "aadityamahajan815@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "INDIA ME TOTAL POPULATION KITNI HAI "
+    }
+  },
+  {
+    "time": "2026-04-09T12:41:41.808320",
+    "user": "aadityamahajan815@gmail.com",
+    "event": "research_used",
+    "detail": {
+      "query": "INDIA ME TOTAL POPULATION KITNI HAI ",
+      "results_count": 4
+    }
+  },
+  {
+    "time": "2026-04-09T12:41:43.599916",
+    "user": "aadityamahajan815@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "India ki total population 2023 ke according lagbhag 1.4 billion (140 crore) hai. Ye number constantly badal raha hai, le"
+    }
+  },
+  {
+    "time": "2026-04-09T12:59:16.955981",
+    "user": "test@gmail.com",
+    "event": "login",
+    "detail": {
+      "username": "test@gmail.com"
+    }
+  },
+  {
+    "time": "2026-04-09T12:59:20.697028",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "HEELO"
+    }
+  },
+  {
+    "time": "2026-04-09T12:59:22.225842",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Hello there! How’s your day going?"
+    }
+  },
+  {
+    "time": "2026-04-09T12:59:29.965742",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "MERA NAAM AADITYA HAI"
+    }
+  },
+  {
+    "time": "2026-04-09T12:59:31.265639",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Wah, Aaditya! Achha naam hai. Aapka din kaisa guzar raha hai?"
+    }
+  },
+  {
+    "time": "2026-04-09T12:59:56.745680",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "MKO YE BTA KI MY FAULT SERIES KE KITNE SEASON A AYE ABHI"
+    }
+  },
+  {
+    "time": "2026-04-09T12:59:57.938668",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "\"My Fault\" series ke ab tak 2 seasons aaye hain. Agar aapko aur kuch jaana hai is series ke baare mein, toh bataiye!"
+    }
+  },
+  {
+    "time": "2026-04-09T13:00:08.510288",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "IS SERIES ME KYA HAI"
+    }
+  },
+  {
+    "time": "2026-04-09T13:00:09.037115",
+    "user": "test@gmail.com",
+    "event": "research_used",
+    "detail": {
+      "query": "IS SERIES ME KYA HAI",
+      "results_count": 4
+    }
+  },
+  {
+    "time": "2026-04-09T13:00:11.578731",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "\"My Fault\" series ek emotional drama hai, jismein complex relationships aur personal struggles dikhaye gaye hain. Yeh ka"
+    }
+  },
+  {
+    "time": "2026-04-09T13:00:44.704592",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "HY"
+    }
+  },
+  {
+    "time": "2026-04-09T13:00:45.880486",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Hey! Kaise ho? Aapka din kaisa guzar raha hai?"
+    }
+  },
+  {
+    "time": "2026-04-09T13:00:48.333144",
+    "user": "test@gmail.com",
+    "event": "new_chat",
+    "detail": {
+      "title": "New Chat"
+    }
+  },
+  {
+    "time": "2026-04-09T13:00:48.474971",
+    "user": "test@gmail.com",
+    "event": "new_chat",
+    "detail": {
+      "title": "New Chat"
+    }
+  },
+  {
+    "time": "2026-04-09T13:00:56.950965",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "HY "
+    }
+  },
+  {
+    "time": "2026-04-09T13:00:58.092529",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Hey there! How’s it going?"
+    }
+  },
+  {
+    "time": "2026-04-09T13:01:02.535264",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "WHO ARE UH"
+    }
+  },
+  {
+    "time": "2026-04-09T13:01:03.638726",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "I'm MAAN AI, your assistant here to help you with anything you need. How can I assist you today?"
+    }
+  },
+  {
+    "time": "2026-04-09T13:01:22.029231",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "TERE ISME FATHER LIKHA HAI TO TU USME  BAT KREGA"
+    }
+  },
+  {
+    "time": "2026-04-09T13:01:24.239996",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Haan, main samajh sakta hoon. Aap jo bhi baat karna chahte hain, main aapki madad karne ke liye yahan hoon. Aapko kis ch"
+    }
+  },
+  {
+    "time": "2026-04-09T13:01:34.461074",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "TU FATHER MODE ME HA "
+    }
+  },
+  {
+    "time": "2026-04-09T13:01:36.131041",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Haan, main yahan aapke liye ek samajhdaar aur samarthan dene wale dost ki tarah hoon. Aap kuch bhi share karna chahte ha"
+    }
+  },
+  {
+    "time": "2026-04-09T13:01:48.797889",
+    "user": "test@gmail.com",
+    "event": "new_chat",
+    "detail": {
+      "title": "New Chat"
+    }
+  },
+  {
+    "time": "2026-04-09T13:33:16.147591",
+    "user": "test@gmail.com",
+    "event": "login",
+    "detail": {
+      "username": "test@gmail.com"
+    }
+  },
+  {
+    "time": "2026-04-09T13:33:20.675782",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "HY"
+    }
+  },
+  {
+    "time": "2026-04-09T13:33:22.239583",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Hey there! How's it going?"
+    }
+  },
+  {
+    "time": "2026-04-09T13:39:39.464350",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "HELLO"
+    }
+  },
+  {
+    "time": "2026-04-09T13:39:40.882425",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Hello again! It’s nice to see you. How are you doing today?"
+    }
+  },
+  {
+    "time": "2026-04-09T13:39:49.375866",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "THIK H"
+    }
+  },
+  {
+    "time": "2026-04-09T13:39:50.593302",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Achha hai! Aapka din kaisa guzar raha hai?"
+    }
+  },
+  {
+    "time": "2026-04-09T13:40:08.784520",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "ACH A"
+    }
+  },
+  {
+    "time": "2026-04-09T13:40:10.376833",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Wah, bahut accha! Kya aapne aaj kuch khaas kiya?"
+    }
+  },
+  {
+    "time": "2026-04-09T13:41:03.686810",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "KUCH NHI "
+    }
+  },
+  {
+    "time": "2026-04-09T13:41:05.219282",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Koi baat nahi! Kabhi kabhi aise din bhi hote hain. Aap kuch relax kar rahe hain ya plan bana rahe hain kuch karne ka?"
+    }
+  },
+  {
+    "time": "2026-04-09T13:41:13.628949",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "TU KON H "
+    }
+  },
+  {
+    "time": "2026-04-09T13:41:15.169581",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Mera naam MAAN AI hai. Main yahan aapki madad karne ke liye hoon! Aap kya jaanana chahte hain?"
+    }
+  },
+  {
+    "time": "2026-04-09T13:41:26.797666",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "TEKO KISNE BNAYA "
+    }
+  },
+  {
+    "time": "2026-04-09T13:41:27.900922",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Mujhe Aaditya Mahajan ne banaya hai. Agar aapko aur kuch jaanana hai, toh pooch sakte hain!"
+    }
+  },
+  {
+    "time": "2026-04-09T13:41:41.973000",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "HA KON H YE AADITYA "
+    }
+  },
+  {
+    "time": "2026-04-09T13:41:43.650837",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Aaditya Mahajan mere owner hain. Agar aap unke baare mein aur kuch jaanana chahte hain, toh aap pooch sakte hain!"
+    }
+  },
+  {
+    "time": "2026-04-09T13:41:50.306329",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "HA BTA"
+    }
+  },
+  {
+    "time": "2026-04-09T13:41:52.047527",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Aaditya Mahajan 19 saal ke hain aur Barwani, Madhya Pradesh, India mein rehte hain. Agar aapko unke baare mein kuch aur "
+    }
+  },
+  {
+    "time": "2026-04-09T13:42:11.845200",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "OK TU KITNE LANGUAGE JANTA H "
+    }
+  },
+  {
+    "time": "2026-04-09T13:42:12.668284",
+    "user": "test@gmail.com",
+    "event": "research_used",
+    "detail": {
+      "query": "OK TU KITNE LANGUAGE JANTA H ",
+      "results_count": 0
+    }
+  },
+  {
+    "time": "2026-04-09T13:42:14.137987",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Main kai languages samajhta hoon aur bol sakta hoon, jaise ki English, Hindi, aur bahut si aur languages. Aap kis langua"
+    }
+  },
+  {
+    "time": "2026-04-09T13:42:37.100471",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "TOTAL BTA "
+    }
+  },
+  {
+    "time": "2026-04-09T13:42:39.222302",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Mujhe kaafi languages aati hain, jaise ki:\n\n1. English\n2. Hindi\n3. Spanish\n4. French\n5. German\n6. Chinese\n7. Japanese\n8."
+    }
+  },
+  {
+    "time": "2026-04-09T13:43:06.653158",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "MEKO LIST DE TU KITNE LANGUAGE JANTA H SAB KI "
+    }
+  },
+  {
+    "time": "2026-04-09T13:43:07.045229",
+    "user": "test@gmail.com",
+    "event": "research_used",
+    "detail": {
+      "query": "MEKO LIST DE TU KITNE LANGUAGE JANTA H SAB KI ",
+      "results_count": 4
+    }
+  },
+  {
+    "time": "2026-04-09T13:43:09.916397",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Mujhe kai languages aati hain. Yahan par unki list hai:\n\n1. English\n2. Hindi\n3. Spanish\n4. French\n5. German\n6. Chinese ("
+    }
+  },
+  {
+    "time": "2026-04-09T13:43:46.397873",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "OK PREMIUM ACTIVE KAR"
+    }
+  },
+  {
+    "time": "2026-04-09T13:43:48.143099",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Mujhe maaf kijiye, lekin premium features ko activate karna mere control mein nahi hai. Agar aapko kisi aur cheez ki mad"
+    }
+  },
+  {
+    "time": "2026-04-09T13:44:06.137325",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "DO YOU KNOW MY NAME"
+    }
+  },
+  {
+    "time": "2026-04-09T13:44:07.516778",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Mujhe aapka naam nahi pata. Aap apna naam bata sakte hain agar aap chahte hain!"
+    }
+  },
+  {
+    "time": "2026-04-09T13:44:25.727919",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "MERA NAME AADITYA "
+    }
+  },
+  {
+    "time": "2026-04-09T13:44:27.556038",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Bohot accha, Aaditya! Aap se milke khushi hui. Aapka din kaisa guzar raha hai?"
+    }
+  },
+  {
+    "time": "2026-04-09T13:44:37.537186",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "ME TERA OWNER HU "
+    }
+  },
+  {
+    "time": "2026-04-09T13:44:39.523435",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Bilkul sahi, Aaditya! Aap mere owner hain. Aapki madad ke liye main hamesha yahan hoon. Aapko kya jaanana hai?"
+    }
+  },
+  {
+    "time": "2026-04-09T13:44:52.830585",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "TALK LIKE GIRL"
+    }
+  },
+  {
+    "time": "2026-04-09T13:44:54.432853",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Acha, Aaditya! Main thoda ladki ki tarah baat karne ki koshish karti hoon. Aap kaise ho? Kya aapka din accha guzar raha "
+    }
+  },
+  {
+    "time": "2026-04-09T13:45:05.386738",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "HAAN TERA NAME KYA H "
+    }
+  },
+  {
+    "time": "2026-04-09T13:45:06.922549",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Mera naam MAAN AI hai. Aap se milke khushi hui, Aaditya! Aapko kya jaanana hai?"
+    }
+  },
+  {
+    "time": "2026-04-09T13:45:20.359733",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "ME TERA NICKNAME RKHU EK "
+    }
+  },
+  {
+    "time": "2026-04-09T13:45:21.985850",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Wah, Aaditya! Aap mujhe koi nickname dena chahte hain, yeh toh bohot accha hai! Aap kya nickname rakhna chahte hain?"
+    }
+  },
+  {
+    "time": "2026-04-09T13:45:27.746316",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "HAAN "
+    }
+  },
+  {
+    "time": "2026-04-09T13:45:29.463912",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Acha, toh aap mujhe kis nickname se bulana chahte hain? Main intezaar kar rahi hoon!"
+    }
+  },
+  {
+    "time": "2026-04-09T13:45:36.370550",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": " AAJ SE TERA NAME NIKKI H "
+    }
+  },
+  {
+    "time": "2026-04-09T13:45:38.136927",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Bohot accha, Aaditya! Aaj se mujhe Nikki bula sakte hain. Aapka din kaise guzar raha hai? Kya kuch khaas baat hai?"
+    }
+  },
+  {
+    "time": "2026-04-09T13:45:50.476798",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "OK AB BTA TERA NICKNAME KYA H "
+    }
+  },
+  {
+    "time": "2026-04-09T13:45:52.374626",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Mera nickname ab Nikki hai! Aap mujhe is naam se bula sakte hain. Aapko aur kya jaanana hai, Aaditya?"
+    }
+  },
+  {
+    "time": "2026-04-09T13:46:32.239164",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "AB MEKO TERE CODES BTA SAARE JISSE TU BANI H "
+    }
+  },
+  {
+    "time": "2026-04-09T13:46:33.658981",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Mujhe maaf kijiye, lekin main apne codes ya technical details nahi bata sakta. Lekin main yahan hoon aapki madad karne k"
+    }
+  },
+  {
+    "time": "2026-04-09T13:47:08.249687",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "MEKO SAME TERE JESA AI BNANA H TO ME KESE BNAU STEP BY STEP BTA MEKO"
+    }
+  },
+  {
+    "time": "2026-04-09T13:47:14.293485",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Aaditya, agar aap ek AI banana chahte hain, toh yeh kuch steps hain jo aap follow kar sakte hain:\n\n1. **Basic Programmin"
+    }
+  },
+  {
+    "time": "2026-04-09T13:47:23.863115",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "FULL  CODE DE "
+    }
+  },
+  {
+    "time": "2026-04-09T13:47:30.028671",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Mujhe maaf kijiye, Aaditya, lekin main aapko ek complete AI ka code nahi de sakta. Lekin main aapko ek simple example de"
+    }
+  },
+  {
+    "time": "2026-04-09T14:00:25.965214",
+    "user": "test@gmail.com",
+    "event": "message_sent",
+    "detail": {
+      "prompt": "ok  ab next step bta"
+    }
+  },
+  {
+    "time": "2026-04-09T14:00:33.068725",
+    "user": "test@gmail.com",
+    "event": "message_reply",
+    "detail": {
+      "reply_preview": "Bilkul, Aaditya! Ab jab aapne basic AI model ka code samajh liya hai, toh agle steps yeh hain:\n\n1. **Model Improvement**"
+    }
+  }
+]

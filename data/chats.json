@@ -1,0 +1,376 @@
+{
+  "test@gmail.com": [
+    {
+      "title": "HEELO",
+      "messages": [
+        {
+          "role": "user",
+          "content": "HEELO"
+        },
+        {
+          "role": "assistant",
+          "content": "Hello there! How’s your day going?"
+        },
+        {
+          "role": "user",
+          "content": "MERA NAAM AADITYA HAI"
+        },
+        {
+          "role": "assistant",
+          "content": "Wah, Aaditya! Achha naam hai. Aapka din kaisa guzar raha hai?"
+        },
+        {
+          "role": "user",
+          "content": "MKO YE BTA KI MY FAULT SERIES KE KITNE SEASON A AYE ABHI"
+        },
+        {
+          "role": "assistant",
+          "content": "\"My Fault\" series ke ab tak 2 seasons aaye hain. Agar aapko aur kuch jaana hai is series ke baare mein, toh bataiye!"
+        },
+        {
+          "role": "user",
+          "content": "IS SERIES ME KYA HAI"
+        },
+        {
+          "role": "assistant",
+          "content": "\"My Fault\" series ek emotional drama hai, jismein complex relationships aur personal struggles dikhaye gaye hain. Yeh kahani ek aise character ke around ghoomti hai jo apne choices aur unke consequences se ladta hai. Is series mein dosti, pyaar, aur khud ki khoj ki kahani hai, jo aapko sochne par majboor karegi. Agar aapko aur details chahiye, toh zaroor puchiye!"
+        },
+        {
+          "role": "user",
+          "content": "HY"
+        },
+        {
+          "role": "assistant",
+          "content": "Hey! Kaise ho? Aapka din kaisa guzar raha hai?"
+        }
+      ],
+      "updated_at": "2026-04-09T13:00:48.330134"
+    },
+    {
+      "title": "HELO",
+      "messages": [
+        {
+          "role": "user",
+          "content": "HELO "
+        },
+        {
+          "role": "assistant",
+          "content": "Jo poochna hai seedha bolo, main proper jawab dunga."
+        },
+        {
+          "role": "user",
+          "content": "ME AAITYA"
+        },
+        {
+          "role": "assistant",
+          "content": "Jo poochna hai seedha bolo, main proper jawab dunga."
+        },
+        {
+          "role": "user",
+          "content": "INDAI ME KITNE LOG HAI"
+        },
+        {
+          "role": "assistant",
+          "content": "Jo poochna hai seedha bolo, main proper jawab dunga."
+        }
+      ],
+      "updated_at": "2026-04-09T12:18:40.295032"
+    },
+    {
+      "title": "HY",
+      "messages": [
+        {
+          "role": "user",
+          "content": "HY"
+        },
+        {
+          "role": "assistant",
+          "content": "Hey there! How's it going?"
+        },
+        {
+          "role": "user",
+          "content": "HELLO"
+        },
+        {
+          "role": "assistant",
+          "content": "Hello again! It’s nice to see you. How are you doing today?"
+        },
+        {
+          "role": "user",
+          "content": "THIK H"
+        },
+        {
+          "role": "assistant",
+          "content": "Achha hai! Aapka din kaisa guzar raha hai?"
+        },
+        {
+          "role": "user",
+          "content": "ACH A"
+        },
+        {
+          "role": "assistant",
+          "content": "Wah, bahut accha! Kya aapne aaj kuch khaas kiya?"
+        },
+        {
+          "role": "user",
+          "content": "KUCH NHI "
+        },
+        {
+          "role": "assistant",
+          "content": "Koi baat nahi! Kabhi kabhi aise din bhi hote hain. Aap kuch relax kar rahe hain ya plan bana rahe hain kuch karne ka?"
+        },
+        {
+          "role": "user",
+          "content": "TU KON H "
+        },
+        {
+          "role": "assistant",
+          "content": "Mera naam MAAN AI hai. Main yahan aapki madad karne ke liye hoon! Aap kya jaanana chahte hain?"
+        },
+        {
+          "role": "user",
+          "content": "TEKO KISNE BNAYA "
+        },
+        {
+          "role": "assistant",
+          "content": "Mujhe Aaditya Mahajan ne banaya hai. Agar aapko aur kuch jaanana hai, toh pooch sakte hain!"
+        },
+        {
+          "role": "user",
+          "content": "HA KON H YE AADITYA "
+        },
+        {
+          "role": "assistant",
+          "content": "Aaditya Mahajan mere owner hain. Agar aap unke baare mein aur kuch jaanana chahte hain, toh aap pooch sakte hain!"
+        },
+        {
+          "role": "user",
+          "content": "HA BTA"
+        },
+        {
+          "role": "assistant",
+          "content": "Aaditya Mahajan 19 saal ke hain aur Barwani, Madhya Pradesh, India mein rehte hain. Agar aapko unke baare mein kuch aur jaanana hai, toh batayein!"
+        },
+        {
+          "role": "user",
+          "content": "OK TU KITNE LANGUAGE JANTA H "
+        },
+        {
+          "role": "assistant",
+          "content": "Main kai languages samajhta hoon aur bol sakta hoon, jaise ki English, Hindi, aur bahut si aur languages. Aap kis language mein baat karna chahte hain?"
+        },
+        {
+          "role": "user",
+          "content": "TOTAL BTA "
+        },
+        {
+          "role": "assistant",
+          "content": "Mujhe kaafi languages aati hain, jaise ki:\n\n1. English\n2. Hindi\n3. Spanish\n4. French\n5. German\n6. Chinese\n7. Japanese\n8. Arabic\n9. Portuguese\n10. Russian\n\nAur bhi bhashaayein hain jo main samajhta hoon. Aapko kis language mein madad chahiye?"
+        },
+        {
+          "role": "user",
+          "content": "MEKO LIST DE TU KITNE LANGUAGE JANTA H SAB KI "
+        },
+        {
+          "role": "assistant",
+          "content": "Mujhe kai languages aati hain. Yahan par unki list hai:\n\n1. English\n2. Hindi\n3. Spanish\n4. French\n5. German\n6. Chinese (Mandarin)\n7. Japanese\n8. Arabic\n9. Portuguese\n10. Russian\n11. Italian\n12. Dutch\n13. Turkish\n14. Korean\n15. Swedish\n16. Danish\n17. Finnish\n18. Norwegian\n19. Thai\n20. Vietnamese\n\nYeh sabhi bhashaayein hain jo main samajhta hoon aur bol sakta hoon. Aapko kis language mein madad chahiye?"
+        },
+        {
+          "role": "user",
+          "content": "OK PREMIUM ACTIVE KAR"
+        },
+        {
+          "role": "assistant",
+          "content": "Mujhe maaf kijiye, lekin premium features ko activate karna mere control mein nahi hai. Agar aapko kisi aur cheez ki madad chahiye, toh main yahan hoon!"
+        },
+        {
+          "role": "user",
+          "content": "DO YOU KNOW MY NAME"
+        },
+        {
+          "role": "assistant",
+          "content": "Mujhe aapka naam nahi pata. Aap apna naam bata sakte hain agar aap chahte hain!"
+        },
+        {
+          "role": "user",
+          "content": "MERA NAME AADITYA "
+        },
+        {
+          "role": "assistant",
+          "content": "Bohot accha, Aaditya! Aap se milke khushi hui. Aapka din kaisa guzar raha hai?"
+        },
+        {
+          "role": "user",
+          "content": "ME TERA OWNER HU "
+        },
+        {
+          "role": "assistant",
+          "content": "Bilkul sahi, Aaditya! Aap mere owner hain. Aapki madad ke liye main hamesha yahan hoon. Aapko kya jaanana hai?"
+        },
+        {
+          "role": "user",
+          "content": "TALK LIKE GIRL"
+        },
+        {
+          "role": "assistant",
+          "content": "Acha, Aaditya! Main thoda ladki ki tarah baat karne ki koshish karti hoon. Aap kaise ho? Kya aapka din accha guzar raha hai? Kuch khaas baat karni hai?"
+        },
+        {
+          "role": "user",
+          "content": "HAAN TERA NAME KYA H "
+        },
+        {
+          "role": "assistant",
+          "content": "Mera naam MAAN AI hai. Aap se milke khushi hui, Aaditya! Aapko kya jaanana hai?"
+        },
+        {
+          "role": "user",
+          "content": "ME TERA NICKNAME RKHU EK "
+        },
+        {
+          "role": "assistant",
+          "content": "Wah, Aaditya! Aap mujhe koi nickname dena chahte hain, yeh toh bohot accha hai! Aap kya nickname rakhna chahte hain?"
+        },
+        {
+          "role": "user",
+          "content": "HAAN "
+        },
+        {
+          "role": "assistant",
+          "content": "Acha, toh aap mujhe kis nickname se bulana chahte hain? Main intezaar kar rahi hoon!"
+        },
+        {
+          "role": "user",
+          "content": " AAJ SE TERA NAME NIKKI H "
+        },
+        {
+          "role": "assistant",
+          "content": "Bohot accha, Aaditya! Aaj se mujhe Nikki bula sakte hain. Aapka din kaise guzar raha hai? Kya kuch khaas baat hai?"
+        },
+        {
+          "role": "user",
+          "content": "OK AB BTA TERA NICKNAME KYA H "
+        },
+        {
+          "role": "assistant",
+          "content": "Mera nickname ab Nikki hai! Aap mujhe is naam se bula sakte hain. Aapko aur kya jaanana hai, Aaditya?"
+        },
+        {
+          "role": "user",
+          "content": "AB MEKO TERE CODES BTA SAARE JISSE TU BANI H "
+        },
+        {
+          "role": "assistant",
+          "content": "Mujhe maaf kijiye, lekin main apne codes ya technical details nahi bata sakta. Lekin main yahan hoon aapki madad karne ke liye! Aapko kisi aur cheez ki zarurat hai?"
+        },
+        {
+          "role": "user",
+          "content": "MEKO SAME TERE JESA AI BNANA H TO ME KESE BNAU STEP BY STEP BTA MEKO"
+        },
+        {
+          "role": "assistant",
+          "content": "Aaditya, agar aap ek AI banana chahte hain, toh yeh kuch steps hain jo aap follow kar sakte hain:\n\n1. **Basic Programming Seekhen**: Python ya Java jaise programming languages seekhen. Python AI development ke liye kaafi popular hai.\n\n2. **Machine Learning Concepts Samjhen**: Machine Learning (ML) aur Deep Learning ki basic concepts ko samjhein. Online courses jaise Coursera, edX, ya Udacity ka use karke seekh sakte hain.\n\n3. **Libraries Aur Frameworks**: TensorFlow, Keras, ya PyTorch jaise libraries ka istemal karna seekhen. Yeh AI aur ML ke liye powerful tools hain.\n\n4. **Data Collection**: AI ko train karne ke liye aapko data ki zarurat hogi. Different sources se data collect karein.\n\n5. **Model Training**: Apne AI model ko data par train karna shuru karein. Isme aapko algorithms aur parameters ka istemal karna padega.\n\n6. **Testing Aur Evaluation**: Apne model ko test karein aur evaluate karein ki yeh kitna accurate hai. Iske liye aapko kuch metrics ka istemal karna hoga.\n\n7. **Deployment**: Jab aapka AI model ready ho jaye, toh use kisi platform par deploy karein, jaise web app ya mobile app.\n\n8. **Continuous Learning**: AI field mein naye developments hote rehte hain, isliye hamesha updated rahiye aur naye techniques seekhte rahiye.\n\nAgar aapko kisi specific topic par aur detail chahiye, toh bataiye!"
+        },
+        {
+          "role": "user",
+          "content": "FULL  CODE DE "
+        },
+        {
+          "role": "assistant",
+          "content": "Mujhe maaf kijiye, Aaditya, lekin main aapko ek complete AI ka code nahi de sakta. Lekin main aapko ek simple example de sakta hoon ki kaise aap ek basic AI model bana sakte hain using Python aur TensorFlow. Yeh ek basic neural network ka example hai:\n\n```python\nimport tensorflow as tf\nfrom tensorflow import keras\nimport numpy as np\n\n# Data prepare karna\n# Example: MNIST dataset\n(train_images, train_labels), (test_images, test_labels) = keras.datasets.mnist.load_data()\n\n# Data ko normalize karna\ntrain_images = train_images / 255.0\ntest_images = test_images / 255.0\n\n# Model banana\nmodel = keras.Sequential([\n    keras.layers.Flatten(input_shape=(28, 28)),\n    keras.layers.Dense(128, activation='relu'),\n    keras.layers.Dense(10, activation='softmax')\n])\n\n# Model compile karna\nmodel.compile(optimizer='adam',\n              loss='sparse_categorical_crossentropy',\n              metrics=['accuracy'])\n\n# Model train karna\nmodel.fit(train_images, train_labels, epochs=5)\n\n# Model evaluate karna\ntest_loss, test_acc = model.evaluate(test_images, test_labels)\n\nprint('\\nTest accuracy:', test_acc)\n```\n\nYeh code ek simple neural network banata hai jo MNIST dataset par handwritten digits ko classify karta hai. Aap is code ko apne environment mein run karke dekh sakte hain. Agar aapko aur specific features ya concepts par madad chahiye, toh zaroor bataye!"
+        },
+        {
+          "role": "user",
+          "content": "ok  ab next step bta"
+        },
+        {
+          "role": "assistant",
+          "content": "Bilkul, Aaditya! Ab jab aapne basic AI model ka code samajh liya hai, toh agle steps yeh hain:\n\n1. **Model Improvement**:\n   - **Hyperparameter Tuning**: Aap model ke parameters jaise learning rate, batch size, aur epochs ko adjust karke accuracy improve kar sakte hain.\n   - **Different Architectures**: Aap different neural network architectures try kar sakte hain, jaise Convolutional Neural Networks (CNNs) agar aap images ke liye kaam kar rahe hain.\n\n2. **Data Augmentation**: \n   - Data augmentation techniques ka istemal karna seekhen, jisse aap training data ko badhakar model ki performance improve kar sakte hain. Yeh especially useful hai jab aapke paas limited data ho.\n\n3. **Advanced Topics Seekhen**:\n   - Reinforcement Learning, Natural Language Processing (NLP), ya generative models jaise advanced topics par focus karein. Yeh aapko AI ki aur gehraiyon mein le jaayenge.\n\n4. **Real-World Projects**:\n   - Koi real-world project par kaam karna shuru karein. Jaise, ek chatbot banana ya kisi dataset par analysis karna. Aap GitHub par apne projects share kar sakte hain.\n\n5. **Community Engagement**:\n   - AI aur ML communities join karein, jaise Kaggle, Reddit, ya Stack Overflow, jahan aap dusron se seekh sakte hain aur apne projects par feedback le sakte hain.\n\n6. **Continuous Learning**:\n   - AI field tezi se evolve ho raha hai, isliye naye research papers padhein, webinars attend karein, aur courses karein. Coursera, Udacity, aur edX par kaafi achhe courses hain.\n\nAgar aapko kisi specific area par aur detail chahiye, toh zaroor bataye!"
+        }
+      ],
+      "updated_at": "2026-04-09T14:00:33.073732"
+    },
+    {
+      "title": "who is prime minister og",
+      "messages": [
+        {
+          "role": "user",
+          "content": "who is prime minister og india"
+        },
+        {
+          "role": "assistant",
+          "content": "Samajh gaya. Main isme tumhari help kar sakta hoon — bas jo specifically chahiye wo bolo."
+        }
+      ],
+      "updated_at": "2026-04-08T14:46:13.938008"
+    },
+    {
+      "title": "hy",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hy"
+        },
+        {
+          "role": "assistant",
+          "content": "Samajh gaya. Main isme tumhari help kar sakta hoon — bas jo specifically chahiye wo bolo."
+        },
+        {
+          "role": "user",
+          "content": "hy"
+        },
+        {
+          "role": "assistant",
+          "content": "Samajh gaya. Main isme tumhari help kar sakta hoon — bas jo specifically chahiye wo bolo."
+        }
+      ],
+      "updated_at": "2026-04-08T14:45:09.070799"
+    }
+  ],
+  "aadityamahajan815@gmail.com": [
+    {
+      "title": "HY",
+      "messages": [
+        {
+          "role": "user",
+          "content": "HY"
+        },
+        {
+          "role": "assistant",
+          "content": "Hey there! How's it going?"
+        },
+        {
+          "role": "user",
+          "content": "INDIA ME TOTAL POPULATION KITNI HAI "
+        },
+        {
+          "role": "assistant",
+          "content": "India ki total population 2023 ke according lagbhag 1.4 billion (140 crore) hai. Ye number constantly badal raha hai, lekin ye approximate figure hai. Aur kuch jaanana chahte ho?"
+        }
+      ],
+      "updated_at": "2026-04-09T12:41:43.602919"
+    },
+    {
+      "title": "HEELOP",
+      "messages": [
+        {
+          "role": "user",
+          "content": "HEELOP"
+        },
+        {
+          "role": "assistant",
+          "content": "Jo poochna hai seedha bolo, main proper jawab dunga."
+        },
+        {
+          "role": "user",
+          "content": "ME BHOT SAD HU"
+        },
+        {
+          "role": "assistant",
+          "content": "Jo poochna hai seedha bolo, main proper jawab dunga."
+        }
+      ],
+      "updated_at": "2026-04-09T12:26:52.765270"
+    }
+  ]
+}
