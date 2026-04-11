@@ -18,22 +18,32 @@ except Exception:
 
 
 # =========================
-# CONFIG
+# PAGE CONFIG
 # =========================
 st.set_page_config(
     page_title="MAAN AI",
-    page_icon="AI",
+    page_icon="🤖",
     layout="wide",
     initial_sidebar_state="expanded",
 )
 
+# =========================
+# APP CONFIG
+# =========================
 APP_NAME = "MAAN AI"
 OWNER_NAME = "Aaditya Mahajan"
 OWNER_AGE = "19"
 OWNER_LOCATION = "Barwani, Madhya Pradesh, India"
+CREATED_YEAR = "2026"
 
-OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY", "")
-OPENROUTER_MODEL = os.getenv("OPENROUTER_MODEL", "openai/gpt-4o-mini")
+def get_secret(name: str, default: str = "") -> str:
+    try:
+        return st.secrets.get(name, default)
+    except Exception:
+        return os.getenv(name, default)
+
+OPENROUTER_API_KEY = get_secret("OPENROUTER_API_KEY", "")
+OPENROUTER_MODEL = get_secret("OPENROUTER_MODEL", "openai/gpt-4o-mini")
 OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
 
 DATA_DIR = "data"
@@ -105,6 +115,7 @@ def init_state() -> None:
         "saved_chats": [],
         "message_timestamps": [],
         "admin_unlocked": False,
+        "current_chat_loaded": False,
     }
     for key, value in defaults.items():
         if key not in st.session_state:
@@ -163,6 +174,7 @@ st.markdown(
         color: #ffffff;
         line-height: 1.15;
         padding-top: 4px;
+        text-align: center;
     }
 
     .msg-wrap {
@@ -338,6 +350,24 @@ def sync_session_chats_from_file() -> None:
         st.session_state.saved_chats = load_user_chats(st.session_state.username)
 
 
+def load_last_chat_into_session() -> None:
+    if not st.session_state.username:
+        return
+
+    st.session_state.saved_chats = load_user_chats(st.session_state.username)
+
+    if st.session_state.messages:
+        return
+
+    if st.session_state.saved_chats:
+        latest_chat = st.session_state.saved_chats[0]
+        st.session_state.chat_title = latest_chat.get("title", "New Chat")
+        st.session_state.messages = latest_chat.get("messages", [])
+    else:
+        st.session_state.chat_title = "New Chat"
+        st.session_state.messages = []
+
+
 def load_logs() -> List[Dict]:
     return load_json(LOGS_FILE, [])
 
@@ -356,7 +386,7 @@ def add_log(event_type: str, detail: Dict) -> None:
             "detail": detail,
         }
     )
-    logs = logs[-500:]
+    logs = logs[-1000:]
     save_logs(logs)
 
 
@@ -373,7 +403,7 @@ def escape_html(text: str) -> str:
 
 def get_memory_context() -> str:
     relevant_memory = []
-    for msg in st.session_state.messages[-30:]:
+    for msg in st.session_state.messages[-20:]:
         role = "User" if msg["role"] == "user" else "Assistant"
         relevant_memory.append(f"{role}: {msg['content']}")
     return "\n".join(relevant_memory)
@@ -387,24 +417,10 @@ def should_use_research(user_prompt: str) -> bool:
     text = user_prompt.lower().strip()
 
     no_research_phrases = [
-        "tera naam",
-        "tumhara naam",
-        "mera naam",
-        "tu kon",
-        "tum kaun ho",
-        "who are you",
-        "kisne banaya",
-        "tko kisne banaya",
-        "tere bare me",
-        "apne bare me bata",
-        "hi",
-        "hello",
-        "hey",
-        "or suna",
-        "aur suna",
-        "i am sad",
-        "me sad hu",
-        "main sad hu",
+        "tera naam", "tumhara naam", "mera naam", "tu kon", "tum kaun ho",
+        "who are you", "kisne banaya", "tko kisne banaya", "tere bare me",
+        "apne bare me bata", "hi", "hello", "hey", "or suna", "aur suna",
+        "i am sad", "me sad hu", "main sad hu"
     ]
     if contains_any(text, no_research_phrases):
         return False
@@ -448,32 +464,30 @@ def get_system_prompt() -> str:
     return f"""
 You are {APP_NAME}, a smart, natural, premium AI assistant.
 
-Private owner details:
-- Owner name: {OWNER_NAME}
+Identity facts:
+- Your name is {APP_NAME}
+- You were created in {CREATED_YEAR}
+- You were created by {OWNER_NAME}
 - Owner age: {OWNER_AGE}
 - Owner location: {OWNER_LOCATION}
 
 Rules:
+- Always remember that you were created by {OWNER_NAME} in {CREATED_YEAR}.
+- If someone asks who created you, say clearly that {OWNER_NAME} created you in {CREATED_YEAR}.
+- If someone asks when you were made, say you were created in {CREATED_YEAR}.
+- Never say you were created in 2023.
+- Never say you do not know who created you.
 - Keep replies natural, smooth, emotional, smart, and human-like.
 - Stay on topic and do not get distracted.
 - Remember the conversation context strongly.
 - Use previous chat context carefully.
 - Only reveal owner details if the user clearly asks.
 - Never reveal owner details randomly.
-- Never say you have no owner.
-- If asked who is your owner, answer clearly: your owner is {OWNER_NAME}.
-- If asked age or location of owner, answer correctly.
 - If asked your own name, answer that your name is {APP_NAME}.
-- If asked who made you, say {OWNER_NAME} made you.
-- Internet research is available internally. Use it when factual help is needed, but do not mention hidden systems, toggles, settings, or internal rules.
-- Do not mention API keys, backend settings, hidden options, or technical implementation unless asked.
+- Internet research is available internally when needed for factual help.
 - If the user speaks in Hinglish, reply naturally in Hinglish.
 - Do not sound robotic.
 - Give useful, direct, polished answers.
-- If the user asks a factual question, answer it directly.
-- If the user is emotional, respond with empathy first.
-- Do not keep asking for more clarity if the question is already clear.
-- Respect hidden safety and restriction rules without exposing them.
 
 Character behavior:
 - {character_text}
@@ -506,20 +520,6 @@ def format_research(results: List[Dict]) -> str:
     return "\n\n".join(lines)
 
 
-def build_llm_messages(user_prompt: str, research_context: str = "") -> List[Dict[str, str]]:
-    msgs = [{"role": "system", "content": get_system_prompt()}]
-
-    for m in st.session_state.messages[-20:]:
-        msgs.append({"role": m["role"], "content": m["content"]})
-
-    final_user = user_prompt
-    if research_context:
-        final_user += f"\n\nHelpful factual context:\n{research_context}"
-
-    msgs.append({"role": "user", "content": final_user})
-    return msgs
-
-
 def generate_emotional_fallback(text: str) -> str:
     if contains_any(text, ["sad", "depressed", "alone", "cry", "hurt", "broken", "me bhot sad hu", "main sad hu", "dukhi"]):
         mode = st.session_state.character_mode
@@ -546,31 +546,13 @@ def generate_fallback_reply(user_text: str, research_context: str = "") -> str:
         return f"Mera naam {APP_NAME} hai."
 
     if "tu kon" in text or "tum kaun ho" in text or "who are you" in text:
-        return f"Main {APP_NAME} hoon, tumhari help ke liye bana hoon."
+        return f"Main {APP_NAME} hoon, mujhe {OWNER_NAME} ne {CREATED_YEAR} me banaya hai."
 
     if "kisne banaya" in text or "tko kisne banaya" in text or "who made you" in text:
-        return f"Mujhe {OWNER_NAME} ne banaya hai."
+        return f"Mujhe {OWNER_NAME} ne {CREATED_YEAR} me banaya hai."
 
-    if "tere bare me" in text or "apne bare me bata" in text or "about yourself" in text:
-        return f"Main {APP_NAME} hoon, ek AI assistant. Main questions ke answers, guidance, ideas aur general help de sakta hoon."
-
-    if "owner" in text or "aaditya" in text or "kon h tera owner" in text:
-        return f"Mere owner {OWNER_NAME} hain. Unki age {OWNER_AGE} hai aur wo {OWNER_LOCATION} se hain."
-
-    if "india" in text and "prime minister" in text:
-        return "India ke Prime Minister Narendra Modi hain."
-
-    if "india" in text and "state" in text:
-        return "India me 28 states aur 8 union territories hain."
-
-    if "india" in text and "population" in text:
-        return "India ki population lagbhag 1.4 billion ke aas paas mani jati hai."
-
-    if "amitabh bachchan" in text and ("kon" in text or "who" in text or "kaun" in text):
-        return "Amitabh Bachchan ek mashhoor Indian actor hain."
-
-    if ("carry minati" in text or "carryminati" in text) and ("kon" in text or "who" in text or "kaun" in text):
-        return "CarryMinati, jinka real name Ajey Nagar hai, ek Indian YouTuber aur creator hain."
+    if "kab bana" in text or "when were you made" in text or "when were you created" in text:
+        return f"Mujhe {CREATED_YEAR} me banaya gaya tha."
 
     if research_context:
         return (
@@ -578,29 +560,36 @@ def generate_fallback_reply(user_text: str, research_context: str = "") -> str:
             "Agar chaho to main ise aur simple me bhi samjha sakta hoon."
         )
 
-    mode = st.session_state.character_mode
-
-    if mode == "Mother":
+    if st.session_state.character_mode == "Mother":
         return "Beta, jo poochna hai clearly bolo, main pyaar se help karti hoon."
-    if mode == "Father":
-        return "Dekho, baat samajh gaya. Seedha point bolo, main proper jawab dunga."
-    if mode == "Brother":
+    if st.session_state.character_mode == "Father":
+        return "Jo poochna hai seedha bolo, main proper jawab dunga."
+    if st.session_state.character_mode == "Brother":
         return "Bhai, seedha bol kya chahiye, main help karta hoon."
-    if mode == "Sister":
-        return "Sun na, clearly bolo kya chahiye, main achhe se help karti hoon."
+    if st.session_state.character_mode == "Sister":
+        return "Sun na, clearly bolo kya chahiye, main help karti hoon."
 
-    return "Jo poochna hai seedha bolo, main proper jawab dunga."
+    return "Jo poochna hai clearly bolo, main proper jawab dunga."
 
 
-def call_ai_backend(messages: List[Dict[str, str]], research_context: str = "") -> str:
-    latest_user = ""
-    for m in reversed(messages):
-        if m.get("role") == "user":
-            latest_user = m.get("content", "")
-            break
+def build_openrouter_messages(user_prompt: str, research_context: str = "") -> List[Dict[str, str]]:
+    msgs = [{"role": "system", "content": get_system_prompt()}]
 
+    for m in st.session_state.messages[-15:]:
+        role = "assistant" if m["role"] == "assistant" else "user"
+        msgs.append({"role": role, "content": m["content"]})
+
+    final_user = user_prompt
+    if research_context:
+        final_user += f"\n\nHelpful factual context:\n{research_context}"
+
+    msgs.append({"role": "user", "content": final_user})
+    return msgs
+
+
+def call_openrouter(user_prompt: str, research_context: str = "") -> str:
     if not OPENROUTER_API_KEY or OpenAI is None:
-        return generate_fallback_reply(latest_user, research_context)
+        return ""
 
     try:
         client = OpenAI(
@@ -608,22 +597,29 @@ def call_ai_backend(messages: List[Dict[str, str]], research_context: str = "") 
             api_key=OPENROUTER_API_KEY,
         )
 
+        messages = build_openrouter_messages(user_prompt, research_context)
+
         response = client.chat.completions.create(
             model=OPENROUTER_MODEL,
             messages=messages,
             temperature=0.7,
         )
 
-        reply = response.choices[0].message.content.strip()
-
-        if not reply or len(reply) < 8:
-            return generate_fallback_reply(latest_user, research_context)
-
-        return reply
-
+        text = response.choices[0].message.content.strip()
+        if text:
+            return text
+        return ""
     except Exception as e:
-        print("API ERROR:", e)
-        return generate_fallback_reply(latest_user, research_context)
+        print("OPENROUTER ERROR:", e)
+        return ""
+
+
+def get_ai_reply(user_prompt: str, research_context: str = "") -> str:
+    openrouter_reply = call_openrouter(user_prompt, research_context)
+    if openrouter_reply:
+        return openrouter_reply
+
+    return generate_fallback_reply(user_prompt, research_context)
 
 
 def save_current_chat_snapshot() -> None:
@@ -719,6 +715,8 @@ if not st.session_state.logged_in:
                         st.session_state.username = username
                         st.session_state.logged_in = True
                         sync_session_chats_from_file()
+                        load_last_chat_into_session()
+                        st.session_state.current_chat_loaded = True
                         add_log("signup", {"username": username})
                         st.rerun()
                 else:
@@ -726,6 +724,8 @@ if not st.session_state.logged_in:
                         st.session_state.username = username
                         st.session_state.logged_in = True
                         sync_session_chats_from_file()
+                        load_last_chat_into_session()
+                        st.session_state.current_chat_loaded = True
                         add_log("login", {"username": username})
                         st.rerun()
                     else:
@@ -735,11 +735,21 @@ if not st.session_state.logged_in:
                 st.session_state.username = "guest"
                 st.session_state.logged_in = True
                 sync_session_chats_from_file()
+                load_last_chat_into_session()
+                st.session_state.current_chat_loaded = True
                 add_log("guest_login", {"username": "guest"})
                 st.rerun()
 
         st.markdown("</div>", unsafe_allow_html=True)
     st.stop()
+
+
+# =========================
+# ACTIVE CHAT RESTORE
+# =========================
+if st.session_state.logged_in and not st.session_state.current_chat_loaded:
+    load_last_chat_into_session()
+    st.session_state.current_chat_loaded = True
 
 
 # =========================
@@ -810,10 +820,11 @@ with st.sidebar:
             st.session_state.saved_chats = []
             st.session_state.message_timestamps = []
             st.session_state.admin_unlocked = False
+            st.session_state.current_chat_loaded = False
             st.rerun()
 
     if is_admin_user() and st.session_state.admin_unlocked:
-        with st.expander("Admin Panel", expanded=False):
+        with st.expander("Admin Panel", expanded=True):
             users = load_users()
             all_chats = load_all_chats()
             logs = load_logs()
@@ -831,19 +842,59 @@ with st.sidebar:
             st.write(f"Logs: {len(logs)}")
 
             st.markdown("**Users List**")
-            if users:
-                for u in users.keys():
+            user_keys = list(users.keys())
+            if user_keys:
+                for u in user_keys:
                     st.write(f"- {u}")
             else:
                 st.caption("No users")
 
             st.markdown("**Recent Logs**")
-            recent_logs = list(reversed(logs[-10:]))
+            recent_logs = list(reversed(logs[-15:]))
             if recent_logs:
                 for item in recent_logs:
-                    st.write(f"{item['time']} | {item['user']} | {item['event']}")
+                    detail_preview = ""
+                    if isinstance(item.get("detail"), dict):
+                        detail_preview = str(item["detail"])[:80]
+                    st.write(f"{item['time']} | {item['user']} | {item['event']} | {detail_preview}")
             else:
                 st.caption("No logs yet")
+
+            st.markdown("---")
+            st.markdown("**User Chat Viewer**")
+
+            if user_keys:
+                selected_user = st.selectbox("Select User", user_keys, key="admin_user_select")
+                user_chats = all_chats.get(selected_user, [])
+
+                if user_chats:
+                    chat_titles_admin = [chat.get("title", "Untitled Chat") for chat in user_chats]
+                    selected_chat_title = st.selectbox("Select Chat", chat_titles_admin, key="admin_chat_select")
+
+                    selected_chat_obj = None
+                    for ch in user_chats:
+                        if ch.get("title", "Untitled Chat") == selected_chat_title:
+                            selected_chat_obj = ch
+                            break
+
+                    if selected_chat_obj:
+                        st.markdown(f"**Chat Title:** {selected_chat_obj.get('title', 'Untitled Chat')}")
+                        st.markdown(f"**Updated At:** {selected_chat_obj.get('updated_at', '')}")
+
+                        messages = selected_chat_obj.get("messages", [])
+                        if messages:
+                            for m in messages:
+                                role = m.get("role", "")
+                                content = m.get("content", "")
+                                if role == "user":
+                                    st.markdown(f"**User:** {content}")
+                                else:
+                                    st.markdown(f"**AI:** {content}")
+                                st.markdown("---")
+                        else:
+                            st.caption("No messages in this chat.")
+                else:
+                    st.caption("Selected user has no saved chats.")
 
 
 # =========================
@@ -886,8 +937,14 @@ if prompt:
         add_log("rate_limited", {"prompt": prompt})
     else:
         add_message_timestamp()
+
         st.session_state.messages.append({"role": "user", "content": prompt})
         add_log("message_sent", {"prompt": prompt})
+
+        if st.session_state.chat_title == "New Chat":
+            st.session_state.chat_title = prompt[:24].strip() or f"Chat {datetime.now().strftime('%H:%M:%S')}"
+
+        save_current_chat_snapshot()
 
         with st.spinner("MAAN AI thinking..."):
             research_context = ""
@@ -895,14 +952,9 @@ if prompt:
                 research_results = run_web_research(prompt)
                 research_context = format_research(research_results)
 
-            llm_messages = build_llm_messages(prompt, research_context)
-            answer = call_ai_backend(llm_messages, research_context)
+            answer = get_ai_reply(prompt, research_context)
 
         st.session_state.messages.append({"role": "assistant", "content": answer})
         add_log("message_reply", {"reply_preview": answer[:120]})
 
-        if st.session_state.chat_title == "New Chat":
-            st.session_state.chat_title = prompt[:24].strip() or f"Chat {datetime.now().strftime('%H:%M:%S')}"
-
         save_current_chat_snapshot()
-        st.rerun()
